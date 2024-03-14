@@ -22,6 +22,7 @@ end
 #link( 'vim' )
 link( 'spacemacs' )
 link( 'bashrc' )
+link( 'zprofile' )
 link( 'tmux.conf' )
 link( 'gitconfig' )
 link( 'gitignore' )
