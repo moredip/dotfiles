@@ -7,3 +7,5 @@
 . ~/dotfiles/bash/rvm
 . ~/dotfiles/bash/nvm
 . ~/dotfiles/bash/bash_completion
+
+alias gam="/Users/pete/bin/gam/gam"

@@ -99,10 +99,15 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+export PATH="$PNPM_HOME:$PATH"
+
 # pnpm
 export PNPM_HOME="/Users/pete/Library/pnpm"
 export PATH="$PNPM_HOME:$PATH"
 # pnpm end
+
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+alias gam="/Users/pete/bin/gam/gam"

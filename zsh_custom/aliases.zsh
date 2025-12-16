@@ -10,7 +10,7 @@ alias gdm='git diff $(git merge-base HEAD ${1-master})' # show changes that are 
 alias gdc="git diff --cached"
 alias gp="git pull --ff-only" 
 alias gpr="git pull --rebase" 
-alias gm='git fetch && git merge origin/main'
+alias gmo='git fetch && git merge origin/main'
 alias gc="git commit -v"
 alias gs="git stash"
 alias gsp="git stash pop"
@@ -56,3 +56,24 @@ alias ppjson='pbpaste | python -mjson.tool | pbcopy'
 alias edit='$EDITOR'
 
 alias ec='emacsclient -nc $1'
+
+# CircleCI
+cipipe() {
+  local remote_url=$(git config --get remote.origin.url 2>/dev/null)
+
+  if [ -z "$remote_url" ]; then
+    echo "Error: Not in a git repository or no remote origin found"
+    return 1
+  fi
+
+  local org_repo=$(echo "$remote_url" | sed -E 's#.*[:/]([^/]+/[^/]+)\.git.*#\1#')
+
+  if [ -z "$org_repo" ]; then
+    echo "Error: Could not parse GitHub org/repo from: $remote_url"
+    return 1
+  fi
+
+  local url="https://app.circleci.com/pipelines/github/$org_repo"
+  echo "Opening: $url"
+  open "$url"
+}
