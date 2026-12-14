@@ -4,3 +4,9 @@ Port 9122
 
 Host derby
 User pete
+
+Host casita-ha
+    HostName casita.local
+    Port 22222
+    User root
+    IdentityFile ~/.ssh/casita_ha

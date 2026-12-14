@@ -2,3 +2,5 @@
 *.swp
 *.swo
 /tags
+
+**/.claude/settings.local.json
