@@ -14,7 +14,7 @@ def link( src, dest = nil )
 end
 
 def dest_exists?(dest)
-  File.exists?( File.expand_path( dest ) )
+  File.exist?( File.expand_path( dest ) )
 end
 
 #link( 'vimrc' )
