@@ -28,6 +28,8 @@ link( 'tmux.conf' )
 link( 'gitconfig' )
 link( 'gitignore' )
 link( 'ssh/config', '.ssh/config' )
+`mkdir -p ~/.config`
+link( 'rex', '.config/rex' )
 `mkdir -p ~/bin`
 link( 'bin/push_to_s3','bin/push_to_s3' )
 
